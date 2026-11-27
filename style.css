@@ -1,0 +1,239 @@
+/* ---------- Colors ---------- */
+:root {
+  --bg: #f7f5f2;
+  --surface: #ffffff;
+  --text: #1f2328;
+  --muted: #5b6370;
+  --accent: #c8102e;
+  --accent-text: #ffffff;
+  --border: #e2ddd6;
+  --row-alt: #faf8f5;
+}
+
+:root[data-theme="dark"] {
+  --bg: #15171a;
+  --surface: #1e2125;
+  --text: #e9e7e3;
+  --muted: #a3a9b3;
+  --accent: #ff5a6e;
+  --accent-text: #15171a;
+  --border: #33373d;
+  --row-alt: #23272c;
+}
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: relative;
+  padding: 56px 16px 24px;
+  text-align: center;
+}
+
+.portrait {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid var(--surface);
+  outline: 2px solid var(--accent);
+  object-fit: cover;
+}
+
+h1 {
+  margin: 20px 0 4px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.4rem;
+  line-height: 1.2;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--muted);
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 22px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  border-bottom-color: var(--accent);
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 14px;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+}
+
+/* ---------- Sections ---------- */
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 16px 32px;
+}
+
+section {
+  margin-top: 24px;
+  padding: 24px 28px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+h2 {
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.45rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+section p {
+  margin: 0 0 10px;
+}
+
+section p:last-child {
+  margin-bottom: 0;
+}
+
+.entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entries li + li {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 4px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+/* ---------- Courses table ---------- */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+th {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--row-alt);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 8px 16px 40px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 520px) {
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  section {
+    padding: 20px 18px;
+  }
+
+  .portrait {
+    width: 150px;
+    height: 150px;
+  }
+}
